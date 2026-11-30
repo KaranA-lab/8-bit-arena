@@ -6,7 +6,7 @@ import { sfx } from '../lib/audio';
 const RESUME = `${import.meta.env.BASE_URL}Karan-Anilkumar-Resume.pdf`;
 const LINKS = [
   { label: 'PORTFOLIO', href: 'https://karananilkumar.in' },
-  { label: 'LINKEDIN', href: 'https://www.linkedin.com/in/karan-anilkumar' },
+  { label: 'LINKEDIN', href: 'https://www.linkedin.com/in/karan-anilkumar-4b0974199/' },
 ];
 const LEVELS_CLEARED = [
   { when: '2023-26', what: 'Senior Product Designer', where: 'Kyros Tecsol' },
